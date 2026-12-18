@@ -1,0 +1,57 @@
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+h1 {
+    color: #ffffff;
+}
+
+  body {
+    background-color: #ffffff;
+}
+
+
+
+.c1 {
+    color:#ffffff;
+    background-color: #0000ff;
+}
+
+div p {
+    color: #d2691e;
+}
+
+p.c3 {
+    color:black;
+    line-height: 120px;
+    font-size: 40px;
+    font-weight: 700; 
+    text-align: center;
+    background-color: rgba(210, 105, 30, 0.5);
+}
+
+.font-size {
+    font-size: 20rem;
+}
+
+.fixed-card {
+    text-align: center;
+    background-color: #b5a9fe;
+    color: #ffffff;
+    height: 90px;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 1px solid #5f30a6;
+    padding: 10px;
+}
+
+.fluid-card {
+    background-color: #557ffc;
+    color: #ffffff;
+    height: 100px;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 1px solid #3535a1;
+}
